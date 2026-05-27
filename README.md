@@ -1,17 +1,17 @@
 
-# 🎓 **EduMatrix Virtual Classroom** – _Making Virtual College for Everyone_
+# 🎓 **rmatrix Classroom** – _Making Virtual College for Everyone_
 
 **Main Aim: To make all colleges run virtually and make learning accessible to everyone, anywhere!** 🌐  
 
-EduMatrix is a **full-stack web application** designed to revolutionize online education by providing a seamless and interactive virtual classroom experience. Built using the **MERN stack** (MongoDB, Express, React, Node.js), the platform incorporates **real-time communication features** to support live classes, video conferencing, and collaborative tools like a shared whiteboard and chat.
+rmatrix is a **full-stack web application** designed to revolutionize online education by providing a seamless and interactive virtual classroom experience. Built using the **MERN stack** (MongoDB, Express, React, Node.js), the platform incorporates **real-time communication features** to support live classes, video conferencing, and collaborative tools like a shared whiteboard and chat.
 
-![EduMatrix Home Page](assets/homepage.png)
+![rmatrix Home Page](assets/homepage.png)
 
 ---
 
 ## 📚 **About the Project**
 
-The **EduMatrix Virtual Classroom** platform offers a comprehensive solution for institutions and educators to conduct classes online with minimal setup. The system provides **real-time video conferencing**, **chat**, and **interactive whiteboards** to bridge the gap between traditional classrooms and virtual learning.
+The **rmatrix Classroom** platform offers a comprehensive solution for institutions and educators to conduct classes online with minimal setup. The system provides **real-time video conferencing**, **chat**, and **interactive whiteboards** to bridge the gap between traditional classrooms and virtual learning.
 
 ---
 
@@ -76,8 +76,8 @@ Ensure you have the following installed on your machine:
 ### 📥 **1. Clone the Repository**
 
 ```bash
-git clone https://github.com/your-username/edumatrix-virtual-classroom.git
-cd edumatrix-virtual-classroom
+git clone https://github.com/your-username/rmatrix-virtual-classroom.git
+cd rmatrix-virtual-classroom
 ```
 
 ---
@@ -161,7 +161,7 @@ npm run dev
 
 ## 🤝 **Contributing**
 
-We welcome contributions to improve EduMatrix! 🛠️
+We welcome contributions to improve rmatrix! 🛠️
 
 ### Steps to Contribute
 
@@ -197,6 +197,6 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 ## 🎉 **Let’s Make Virtual Learning Accessible for All!**
 
-Thank you for contributing to EduMatrix Virtual Classroom! Together, we can revolutionize the way education is delivered. 🚀
+Thank you for contributing to rmatrix Classroom! Together, we can revolutionize the way education is delivered. 🚀
 
 ---
