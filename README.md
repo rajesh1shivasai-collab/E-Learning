@@ -8,7 +8,6 @@ rmatrix is a **full-stack web application** designed to revolutionize online edu
 ![rmatrix Home Page](assets/homepage.png)
 
 
-
 ---
 
 ## 📚 **About the Project**
